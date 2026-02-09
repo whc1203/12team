@@ -13,7 +13,7 @@ C) Frontend: React/Vue/Angular, Backend: Java/Spring Boot, Database: PostgreSQL/
 D) Full-stack framework (Next.js, Nuxt.js 등)
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: B
 
 ---
 
@@ -26,7 +26,7 @@ C) NoSQL Key-Value Store (Redis 메인 저장소로 사용)
 D) Hybrid (Relational + NoSQL 조합)
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: A
 
 ---
 
@@ -39,7 +39,7 @@ C) Containerized (Docker + Kubernetes)
 D) Serverless Architecture
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: A
 
 ---
 
@@ -52,7 +52,7 @@ C) Long Polling
 D) 실시간 업데이트 불필요 (주기적 polling만)
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: A
 
 ---
 
@@ -65,7 +65,7 @@ C) OAuth 2.0
 D) Hybrid (JWT + Session)
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: A
 
 ---
 
@@ -78,7 +78,7 @@ C) 로컬 파일 시스템
 D) CDN 연동
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: B
 
 ---
 
@@ -91,7 +91,7 @@ C) Browser Cookies
 D) IndexedDB
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: C
 
 ---
 
@@ -104,7 +104,7 @@ C) 대규모 (31-50개 테이블)
 D) 초대규모 (51개 이상)
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: A
 
 ---
 
@@ -117,7 +117,7 @@ C) 자동화 (시간 기반 또는 규칙 기반)
 D) 관리자 + 자동화 조합
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: A
 
 ---
 
@@ -130,7 +130,7 @@ C) 외부 시스템 연동 (POS 등)
 D) 간단한 CRUD만 MVP에 포함
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: A
 
 ---
 
@@ -143,7 +143,7 @@ C) 태블릿 + 모바일 + 데스크톱 (완전 반응형)
 D) 모바일 우선 (Mobile-first)
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: A
 
 ---
 
@@ -156,7 +156,7 @@ C) 중앙 집중식 로깅 (ELK, CloudWatch 등)
 D) 에러 추적 서비스 (Sentry, Rollbar 등)
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: C
 
 ---
 
@@ -169,7 +169,7 @@ C) Unit Test + Integration Test + E2E Test
 D) 테스트 최소화 (MVP 단계에서는 수동 테스트)
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: C
 
 ---
 
@@ -182,7 +182,7 @@ C) 수동 문서 (Markdown)
 D) 코드 주석만
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: A
 
 ---
 
@@ -195,7 +195,7 @@ C) 병렬 개발 (Frontend/Backend 동시)
 D) Backend API 우선, Frontend 나중
 E) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: C
 
 ---
 

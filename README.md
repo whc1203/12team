@@ -1,64 +1,106 @@
-# AIDLC Workshop
+# Table Order Service
 
-AIDLC (AI-Driven Development Life Cycle) 워크샵을 위한 사전 구성 프로젝트입니다.
+소규모 매장을 위한 테이블 주문 서비스입니다.
 
-## 개요
+## 기능
 
-이 프로젝트는 AIDLC 워크샵 참가자들이 별도의 설정 없이 바로 실습을 시작할 수 있도록 필요한 파일과 구조를 미리 세팅해둔 템플릿입니다.
+### 고객 기능
+- 테이블 자동 로그인
+- 메뉴 조회 및 탐색
+- 장바구니 관리
+- 주문 생성 및 내역 조회
 
-## 시작하기
+### 관리자 기능
+- 실시간 주문 모니터링 (SSE)
+- 주문 상태 관리
+- 테이블 관리
+- 메뉴 관리 (CRUD)
 
-1. 이 프로젝트를 클론하거나 다운로드합니다
-2. 프로젝트 디렉토리에서 Kiro IDE 또는 Kiro CLI를 실행합니다
-3. 추가 설정 없이 AIDLC 워크플로우를 바로 시작할 수 있습니다
+## 기술 스택
 
-### 환경별 Agent 설정
+### Backend
+- FastAPI 0.100+
+- SQLAlchemy 2.0+
+- PostgreSQL 14+
+- JWT Authentication
+- AWS S3 (이미지 저장)
 
-이 프로젝트는 실행 환경에 따라 다른 Agent 설정을 사용합니다:
+### Frontend
+- React 18+
+- Vite
+- Tailwind CSS
+- Axios
+- React Router v6
 
-- **Kiro IDE**: `AGENTS.md`를 이용하여 기본 Agent에 가이드 설정
-  - `.kiro/steering/` 디렉토리의 워크플로우 규칙 적용
-  - 한국어 응답 (기술 용어 제외)
-  - 구조화된 워크플로우 가이드
-  - 모든 단계에서 사용자 승인 필수
+## 설치 및 실행
 
-- **Kiro CLI**: `.kiro/agents/aidlc-worker.json`의 agent 설정을 통해 Custom Agent 생성
-  - 한국어 응답 (기술 용어 제외)
-  - 구조화된 워크플로우 가이드
-  - 모든 단계에서 사용자 승인 필수
+### Prerequisites
+- Python 3.11+
+- Node.js 18+
+- PostgreSQL 14+
 
-## 프로젝트 구조
+### Backend 설정
 
+```bash
+cd backend
+
+# 가상 환경 생성
+python -m venv venv
+source venv/bin/activate  # Windows: venv\Scripts\activate
+
+# 의존성 설치
+pip install -r requirements.txt
+
+# 환경 변수 설정
+cp ../.env.example .env
+# .env 파일 수정
+
+# 데이터베이스 마이그레이션
+alembic upgrade head
+
+# 서버 실행
+uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 ```
-aidlc-workshop/
-├── .kiro/                          # Kiro 설정
-│   ├── agents/                     # Custom Agent 설정 (CLI용)
-│   │   └── aidlc-worker.json
-│   ├── steering/                   # AIDLC 워크플로우 규칙
-│   │   └── aws-aidlc-rules/
-│   └── aws-aidlc-rule-details/     # 상세 규칙 문서
-├── AGENTS.md                       # Agent 가이드 (IDE용)
-└── README.md                       # 프로젝트 설명
+
+### Frontend 설정
+
+```bash
+cd frontend
+
+# 의존성 설치
+npm install
+
+# 개발 서버 실행
+npm run dev
+
+# 프로덕션 빌드
+npm run build
 ```
 
-## 사전 구성 내용
+## 테스트
 
-- **AIDLC 워크플로우 규칙**: Inception, Construction, Operations 단계별 가이드
-- **Agent 설정**: aidlc-worker agent
-- **한국어 지원**: 기술 용어를 제외한 모든 응답이 한국어로 제공됩니다
+### Backend 테스트
+```bash
+cd backend
+pytest tests/ --cov=app --cov-report=html
+```
 
-## 워크플로우
+### Frontend 테스트
+```bash
+cd frontend
+npm test -- --coverage
+```
 
-AIDLC는 다음 단계로 구성됩니다:
+## 배포
 
-1. **Inception Phase**: 요구사항 분석, 설계, 계획 수립
-2. **Construction Phase**: 상세 설계, 코드 생성, 빌드 및 테스트
-3. **Operations Phase**: 배포 및 운영 (향후 확장 예정)
+배포 가이드는 `aidlc-docs/construction/table-order-service/infrastructure-design/deployment-architecture.md`를 참조하세요.
 
-## 요구사항
+## API 문서
 
-- Kiro IDE 또는 Kiro CLI 설치
+Backend 서버 실행 후 다음 URL에서 API 문서를 확인할 수 있습니다:
+- Swagger UI: http://localhost:8000/docs
+- ReDoc: http://localhost:8000/redoc
 
 ## 라이선스
 
-워크샵 교육용 프로젝트입니다.
+MIT License
